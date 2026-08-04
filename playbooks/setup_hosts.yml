@@ -48,6 +48,9 @@
         group: root
         mode: "0644"
 
+    - name: Reload sysctl settings
+      command: sysctl --system
+
     - name: Configure firewalld ports
       firewalld:
         port: "{{ item }}"
