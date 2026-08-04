@@ -98,6 +98,10 @@
         enabled: yes
         state: started
 
+    - name: Wait 5 seconds for containerd to start
+      pause:
+        seconds: 30
+
     - name: Generate containerd config
       shell: |
         containerd config default > /etc/containerd/config.toml
