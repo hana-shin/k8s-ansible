@@ -1,0 +1,5 @@
+---
+firewalld_ports:
+  - 6443/tcp
+  - 10250/tcp
+  - 179/tcp
